@@ -1,0 +1,13 @@
+._*
+.DS_Store
+.claude/
+.codex/
+.venv/
+__pycache__/
+*.py[cod]
+*.app/
+*.pkg.tar.*
+/pkg/
+/src/
+/Сравнение/
+/сравнение_крупно.png

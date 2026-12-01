@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Чистый голос
+GenericName=Voice audio processor
+GenericName[ru]=Обработка голосовых записей
+Comment=Clean up voice recordings and normalize their loudness
+Comment[ru]=Убрать шум и выровнять громкость голосовых записей
+Exec=sounddesigner %F
+Icon=sounddesigner
+Terminal=false
+Categories=AudioVideo;Audio;AudioVideoEditing;
+Keywords=audio;voice;noise;loudness;sounddesigner;
+Keywords[ru]=звук;голос;шум;громкость;sounddesigner;
+MimeType=audio/x-wav;audio/mpeg;audio/mp4;audio/aac;audio/flac;audio/ogg;audio/x-aiff;audio/x-ms-wma;audio/amr;video/mp4;video/quicktime;video/x-matroska;video/webm;video/x-msvideo;video/mp2t;
